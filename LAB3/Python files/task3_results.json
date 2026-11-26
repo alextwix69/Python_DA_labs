@@ -1,0 +1,64 @@
+{
+  "test_indices": [
+    38,
+    127,
+    57,
+    93,
+    42,
+    56,
+    22,
+    20,
+    147,
+    84,
+    107,
+    141,
+    104,
+    51,
+    7,
+    49,
+    14,
+    69,
+    63,
+    138,
+    10,
+    140,
+    58,
+    134,
+    132,
+    77,
+    75,
+    18,
+    116,
+    28
+  ],
+  "models": {
+    "GaussianNB": {
+      "default_cv_f1_macro": 0.9496047307812013,
+      "best_cv_f1_macro": 0.9496047307812013,
+      "best_params": {
+        "var_smoothing": 1e-11
+      },
+      "checked_combinations": 4
+    },
+    "DecisionTree": {
+      "default_cv_f1_macro": 0.9496047307812013,
+      "best_cv_f1_macro": 0.9579707438530969,
+      "best_params": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "checked_combinations": 24
+    },
+    "KNN": {
+      "default_cv_f1_macro": 0.9579707438530969,
+      "best_cv_f1_macro": 0.9665359477124185,
+      "best_params": {
+        "kneighborsclassifier__n_neighbors": 3,
+        "kneighborsclassifier__p": 2,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      "checked_combinations": 16
+    }
+  }
+}
